@@ -83,5 +83,7 @@ Observe output waveform and console results
 *OUTPUT* :
 
 <img width="1910" height="1019" alt="Image" src="https://github.com/user-attachments/assets/c832cb72-1234-4e46-a4c3-f9efdd3e9eae" />
+
 <img width="1908" height="1025" alt="Image" src="https://github.com/user-attachments/assets/4f50670f-4602-488f-82bb-7ee4478f4def" />
+
 <img width="1907" height="1026" alt="Image" src="https://github.com/user-attachments/assets/00106a0e-2cce-4da1-ab27-7b7cc1f6ab4f" />
